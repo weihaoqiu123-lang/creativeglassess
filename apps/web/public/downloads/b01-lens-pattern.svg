@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126mm" height="37mm" viewBox="0 0 126 37">
+  <title>B-01 sun lens, original three-strike sample artwork</title>
+  <desc>1:1 flat placement study. Sparse micro marks only at the upper outer corners. No claim about visibility or transmission until compared with a plain-lens sample.</desc>
+  <defs>
+    <clipPath id="blanks">
+      <ellipse cx="27" cy="18.5" rx="27" ry="18.5"/>
+      <ellipse cx="99" cy="18.5" rx="27" ry="18.5"/>
+    </clipPath>
+    <g id="strikes" fill="none" stroke="#d76032" stroke-linecap="round">
+      <path d="M2 5.8l4 4.2M5.5 3.5l4 4.2M9 2l4 4.2" stroke-width=".45"/>
+      <path d="M1.6 12h10" stroke-width=".2"/>
+    </g>
+  </defs>
+  <g id="guide" fill="none" stroke="#777" stroke-width=".18" stroke-dasharray="1 1" opacity=".25">
+    <ellipse cx="27" cy="18.5" rx="27" ry="18.5"/>
+    <ellipse cx="99" cy="18.5" rx="27" ry="18.5"/>
+  </g>
+  <g id="artwork" clip-path="url(#blanks)" opacity=".16">
+    <use href="#strikes" x="2.5" y="2.5"/>
+    <use href="#strikes" x="110" y="2.5"/>
+  </g>
+</svg>

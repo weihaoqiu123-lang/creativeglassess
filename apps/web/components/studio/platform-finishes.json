@@ -1,0 +1,8 @@
+{
+  "square": { "name": "Slate", "body": "#383d42", "accent": "#858a8e", "lens": "#a0a4a5", "opacity": 0.14 },
+  "round": { "name": "Espresso", "body": "#4b3029", "accent": "#8e644d", "lens": "#ab9481", "opacity": 0.20 },
+  "btc": { "name": "Graphite", "body": "#272829", "accent": "#a9814c", "lens": "#62676a", "opacity": 0.29 },
+  "doge": { "name": "Honey", "body": "#aa6426", "accent": "#ba8244", "lens": "#bba18b", "opacity": 0.20 },
+  "shib": { "name": "Oxblood", "body": "#742c31", "accent": "#965054", "lens": "#816f72", "opacity": 0.26 },
+  "bonk": { "name": "Marigold", "body": "#b16e25", "accent": "#c99045", "lens": "#85674c", "opacity": 0.25 }
+}

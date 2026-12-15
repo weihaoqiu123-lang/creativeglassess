@@ -1,0 +1,26 @@
+node_modules/
+.next/
+out/
+coverage/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+*.blend1
+.DS_Store
+Thumbs.db
+
+# Keep the editable film and its selected production stills.
+!assets/render/blender/out/
+assets/render/blender/out/*
+!assets/render/blender/out/btc-200k-product-en/
+!assets/render/blender/out/btc-200k-button/
+assets/render/blender/out/btc-200k-product-en/*
+assets/render/blender/out/btc-200k-button/*
+!assets/render/blender/out/btc-200k-product-en/btc-200k-product.blend
+!assets/render/blender/out/btc-200k-product-en/macro-separated.png
+!assets/render/blender/out/btc-200k-product-en/macro-reassembled.png
+!assets/render/blender/out/btc-200k-button/button-assembly.png

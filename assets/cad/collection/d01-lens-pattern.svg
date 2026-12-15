@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124mm" height="40mm" viewBox="0 0 124 40">
+  <title>D-01 optical lens, original Shiba silhouette sample artwork</title>
+  <desc>1:1 flat placement study. Apply only to the upper outer corners on the outward lens surface. Prescription centre stays clear; do not use as an edging file.</desc>
+  <defs>
+    <clipPath id="blanks">
+      <rect x="0" y="0" width="52" height="40" rx="9"/>
+      <rect x="72" y="0" width="52" height="40" rx="9"/>
+    </clipPath>
+    <g id="shiba" fill="none" stroke="#8d653c" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 7.5V3L2.2 0.7 4.2 3.4 6.2 3.4 8.2 0.7 10.4 3V7.5C9 9.9 7.3 11 5.2 11S1.4 9.9 0 7.5Z" stroke-width=".35"/>
+      <path d="M3.1 6.1h.1m4.1 0h.1M4.4 8.2l.8.5.8-.5" stroke-width=".55"/>
+    </g>
+  </defs>
+  <g id="guide" fill="none" stroke="#777" stroke-width=".18" stroke-dasharray="1 1" opacity=".25">
+    <rect x="0" y="0" width="52" height="40" rx="9"/>
+    <rect x="72" y="0" width="52" height="40" rx="9"/>
+  </g>
+  <g id="artwork" clip-path="url(#blanks)" opacity=".17">
+    <use href="#shiba" x="3.5" y="2.5"/>
+    <use href="#shiba" x="110.1" y="2.5"/>
+  </g>
+</svg>

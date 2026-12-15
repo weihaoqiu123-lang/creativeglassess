@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148mm" height="52mm" viewBox="-74 -26 148 52">
+  <title>X-01 external lens pattern placement concept, 1:1 flat artwork</title>
+  <desc>Sparse low contrast hexagonal lines in the upper outer corners. Centre and lower useful viewing zone are clear.</desc>
+  <defs>
+    <clipPath id="lens"><path d="M-66 19H66l3-4v-29l-5-6H17l-6 7-3 12-8 5-8-5-3-13-6-7h-47l-5 6v29z"/></clipPath>
+    <pattern id="cells" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M2 0h5l2 4-2 4H2L0 4z" fill="none" stroke="#9f784a" stroke-width=".22"/></pattern>
+    <linearGradient id="fadeLeft" x1="0" x2="1"><stop stop-color="white"/><stop offset="1" stop-color="black"/></linearGradient>
+    <linearGradient id="fadeRight" x1="0" x2="1"><stop stop-color="black"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="leftFade"><rect x="-68" y="0" width="36" height="21" fill="url(#fadeLeft)"/></mask>
+    <mask id="rightFade"><rect x="32" y="0" width="36" height="21" fill="url(#fadeRight)"/></mask>
+  </defs>
+  <g clip-path="url(#lens)" opacity=".22">
+    <rect x="-68" y="2" width="36" height="19" fill="url(#cells)" mask="url(#leftFade)"/>
+    <rect x="32" y="2" width="36" height="19" fill="url(#cells)" mask="url(#rightFade)"/>
+  </g>
+</svg>
